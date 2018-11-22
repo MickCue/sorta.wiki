@@ -15,4 +15,12 @@ Separate with : symbol for multiple shows<br>
 
 ##### Queue Episodes for watching inside season folder, e.g /XYZ/Season 1/Episodes/FILES DROPPED HERE:<br>
 Folder called Episodes is automatically created within season folder and all files will move to that<br>
-`user@host: sorta.py -qe`
+`user@host: sorta.py --qe`
+
+
+##### For moving movies to custom location<br>
+`user@host: sorta.py --addloc`
+
+
+##### Move movies to the user specified location<br>
+`user@host: sorta.py -m`
